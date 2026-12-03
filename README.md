@@ -23,7 +23,7 @@ responsable de los datos de tus clientes.
 
 ## 1. Instalar (5 minutos)
 
-1. En la pestaña **Releases**, abre la última versión y descarga `Ofuscador_<versión>_x64-setup.exe`.
+1. En la pestaña **Releases**, abre la última versión y descarga `Zenchai_<versión>_x64-setup.exe`.
 2. Ábrelo. Windows avisará de «editor desconocido», porque el instalador aún no lleva certificado:
    pulsa **Más información → Ejecutar de todas formas**. No pide permisos de administrador.
 3. Se abre el **asistente de bienvenida**. Síguelo: te pide el **código de invitación** que te hemos
@@ -155,6 +155,7 @@ una captura de esa pantalla nos sirve. **No nos envíes textos con datos reales 
 
 ## Desinstalar
 
-Configuración de Windows → Aplicaciones → Ofuscador, y quita la extensión en
-`chrome://extensions` (o `edge://extensions`). Tus datos cifrados se quedan en `%APPDATA%\Ofuscador`: bórrala a mano si
-quieres eliminarlos también.
+Configuración de Windows → Aplicaciones → Zenchai, y quita la extensión en
+`chrome://extensions` (o `edge://extensions`). Tus datos cifrados se quedan en `%APPDATA%\Zenchai`: bórrala a mano si
+quieres eliminarlos también (si lo instalaste antes de la 0.3.70, borra también el acceso `%APPDATA%\Ofuscador`, que
+apunta a ella).
