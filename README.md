@@ -48,10 +48,11 @@ que abres Chrome o la usas: no tienes que descargar nada ni pulsar ↻.
 Si la cargaste desde otra carpeta (por ejemplo, de un `.zip` anterior), la extensión te lo dirá en su
 ventana: quítala y vuelve a cargarla desde la carpeta `extension` de Zenchai.
 
-Desde la extensión 0.3.31, Chrome puede pedir permiso para **claudeusercontent.com**: es el dominio
-donde Claude muestra sus documentos (artefactos), y hace falta para el botón «Ver con mis datos».
-Si en la tarjeta de la extensión, en **Detalles → Acceso a sitios**, está en «Al hacer clic», ponlo
-en «En todos los sitios» o el botón no saldrá.
+Si Chrome no deja entrar a la extensión en algún sitio (en sus **Detalles → Acceso a sitios**, «Al hacer
+clic»), la extensión te lo dice: en un chat, su ventana pone «Zenchai no está funcionando en esta página»;
+en Claude, al abrir un documento (artefacto), sale un aviso porque sin ese permiso no aparece el botón «Ver
+con mis datos». En los dos casos, pulsa el icono de Zenchai y **«Permitir»**, acepta lo que pregunta Chrome
+y recarga la página.
 
 **Dónde protege la extensión:** ChatGPT, claude.ai, Gemini, Copilot (copilot.com,
 copilot.microsoft.com y el de Microsoft 365) y el Modo IA de Google. Al Modo IA entra por
