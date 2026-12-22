@@ -2,7 +2,7 @@
 
 Zenchai protege los datos de tus clientes antes de que lleguen a una IA: ChatGPT, Claude,
 Gemini, Copilot y el Modo IA de Google en el navegador, cualquier otro programa con un atajo y, si
-programas, Claude Code, Codex y Copilot en la terminal (en VS Code, no). Cambia cada nombre, DNI, IBAN, dirección… por una etiqueta como
+programas, Claude Code, Codex y GitHub Copilot (en la terminal y en VS Code). Cambia cada nombre, DNI, IBAN, dirección… por una etiqueta como
 `[PERSONA_1]`. Guarda en tu equipo, cifrado, qué hay detrás de cada etiqueta, y vuelve a poner los
 datos reales cuando lees la respuesta. No hay servidor: nada sale de tu equipo salvo el texto ya
 protegido que tú envías a la IA.
