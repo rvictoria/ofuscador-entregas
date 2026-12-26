@@ -62,6 +62,11 @@ escribes, antes de que nada pueda protegerlo. Si ya habías escrito algo al puls
 Zenchai lo para y te avisa. Las imágenes y los ficheros que adjuntes con el «+» de ese cuadro sí
 se protegen.
 
+**¿Prefieres una ventana propia, como una aplicación?** Abre claude.ai en el Chrome donde tienes la
+extensión e instálalo: **⋮ › Enviar, guardar y compartir › Instalar página como aplicación**. Se abre en su
+ventana, con la extensión puesta. No es lo mismo que la aplicación de Claude para Windows: en esa, Zenchai
+solo protege la pestaña Code.
+
 ## 3. Prueba de 5 minutos
 
 Usa datos inventados la primera vez.
