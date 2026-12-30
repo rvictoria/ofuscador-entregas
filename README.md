@@ -1,7 +1,7 @@
 # Zenchai · guía para probarlo
 
 Zenchai protege los datos de tus clientes antes de que lleguen a una IA: ChatGPT, Claude,
-Gemini, Copilot, Perplexity, DeepSeek y el Modo IA de Google en el navegador, cualquier otro programa con un atajo y, si
+Gemini, Copilot, Perplexity, DeepSeek, Grok, Mistral y el Modo IA de Google en el navegador, cualquier otro programa con un atajo y, si
 programas, Claude Code, Codex y GitHub Copilot (en la terminal y en VS Code). Cambia cada nombre, DNI, IBAN, dirección… por una etiqueta como
 `[PERSONA_1]`. Guarda en tu equipo, cifrado, qué hay detrás de cada etiqueta, y vuelve a poner los
 datos reales cuando lees la respuesta. No hay servidor: nada sale de tu equipo salvo el texto ya
@@ -55,7 +55,7 @@ con mis datos». En los dos casos, pulsa el icono de Zenchai y **«Permitir»**,
 y recarga la página.
 
 **Dónde protege la extensión:** ChatGPT, claude.ai, Gemini, Copilot (copilot.com,
-copilot.microsoft.com y el de Microsoft 365), Perplexity, DeepSeek y el Modo IA de Google. Al Modo IA entra por
+copilot.microsoft.com y el de Microsoft 365), Perplexity, DeepSeek, Grok, Mistral y el Modo IA de Google. Al Modo IA entra por
 **google.com/ai** o con el botón «Modo IA» de la portada de Google, que te lleva ahí. **No escribas
 datos en el cuadro de búsqueda normal de Google:** le manda a Google lo que escribes mientras lo
 escribes, antes de que nada pueda protegerlo. Si ya habías escrito algo al pulsar «Modo IA», el
@@ -71,7 +71,7 @@ solo protege la pestaña Code.
 
 Usa datos inventados la primera vez.
 
-1. **En ChatGPT, Claude, Gemini, Copilot, Perplexity, DeepSeek o el Modo IA de Google**, escribe algo como «Redacta un correo a Laura Méndez Ortega, con DNI
+1. **En ChatGPT, Claude, Gemini, Copilot, Perplexity, DeepSeek, Grok, Mistral o el Modo IA de Google**, escribe algo como «Redacta un correo a Laura Méndez Ortega, con DNI
    48291735S, para recordarle el pago a la cuenta ES91 2100 0418 4502 0005 1332» y pulsa Enviar.
    Zenchai te enseña los datos que va a ocultar. Acepta y mira cómo llega el mensaje a la IA,
    con etiquetas, y cómo ves tú la respuesta, con los datos reales. En Claude, pídele que lo ponga
@@ -156,8 +156,11 @@ Lo que más nos ayuda:
 - Momentos en que preferiste enviar sin proteger o dejaste de usarlo, y por qué.
 - Si lo echarías de menos si desapareciera, y cuánto pagarías al mes por él.
 
-En el panel, **Historial** → **Actividad** muestra solo recuentos, tipos y decisiones (nunca textos ni datos):
-una captura de esa pantalla nos sirve. **No nos envíes textos con datos reales de clientes.**
+**Si algo falla**, en el panel, **Ajustes** → **General** → **Diagnóstico** → **Descargar diagnóstico**, y mándanos el fichero. Lleva
+la versión, el estado y los últimos errores, sin textos, nombres ni datos de clientes. Es texto: puedes abrirlo antes de mandarlo.
+
+Para lo demás, **Historial** → **Actividad** muestra solo recuentos, tipos y decisiones (nunca textos ni datos): una captura de esa
+pantalla nos sirve. **No nos envíes textos con datos reales de clientes.**
 
 ## Desinstalar
 
